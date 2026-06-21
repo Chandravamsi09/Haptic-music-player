@@ -1,0 +1,6 @@
+{
+  "name": "MusicHapticApp",
+  "description": "Experience local music synced with premium, real-time transient haptic vibrations and a dynamic glassmorphic audio visualizer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
